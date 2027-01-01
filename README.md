@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/snehawasthi001/LeetCode/tree/master/0278-first-bad-version) |
 | [0887-super-egg-drop](https://github.com/snehawasthi001/LeetCode/tree/master/0887-super-egg-drop) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/snehawasthi001/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3620-network-recovery-pathways](https://github.com/snehawasthi001/LeetCode/tree/master/3620-network-recovery-pathways) |
@@ -171,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/snehawasthi001/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/snehawasthi001/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
